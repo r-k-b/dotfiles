@@ -1,0 +1,4 @@
+#!/usr/bin/env nu
+
+tmux new -A -d -s "FE_jbtoolbox" nu -e 'nix develop git+ssh://git@github.com/Pacific-Health-Dynamics/PHDSys-webapp.git?ref=main --command jetbrains-toolbox'
+
